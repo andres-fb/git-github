@@ -1,6 +1,6 @@
 # Contenido de este repositorio
 
-Hola Andrés:
+Hola Andrés Barrios:
 
 Este repo cuenta con tres proyectos que usarás para tu curso de Git y Github.
 

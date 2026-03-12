@@ -1,5 +1,7 @@
 # Contenido de este repositorio
 
+Hola Andrés:
+
 Este repo cuenta con tres proyectos que usarás para tu curso de Git y Github.
 
 Los proyectos son los siguientes:
